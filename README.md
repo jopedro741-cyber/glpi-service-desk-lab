@@ -33,7 +33,29 @@ Artigos curtos para o usuário final: troca de senha com segurança, impressora 
 
 ## Prints
 
-_(adicionar em `prints/`: dashboard, lista de chamados, um chamado resolvido do diagnóstico ao encerramento, inventário e tela de SLA — sempre com usuários fictícios e sem senhas ou dados pessoais)_
+### Chamados solucionados
+![Chamados solucionados](prints/chamados-resolvidos.png)
+
+### Chamado de senha bloqueada, do diagnóstico à solução
+![Chamado de senha](prints/chamado-senha.png)
+
+### Chamado de Outlook sem sincronizar
+![Chamado de Outlook](prints/chamado-outlook.png)
+
+### Inventário de computadores
+![Inventário de computadores](prints/inventario-computadores.png)
+
+### Inventário de monitores
+![Inventário de monitores](prints/inventario-monitores.png)
+
+### SLA de resolução por prioridade
+![SLA](prints/sla.png)
+
+### Categorias ITIL de chamados
+![Categorias ITIL](prints/categorias-itil.png)
+
+### Base de conhecimento
+![Base de conhecimento](prints/base-conhecimento.png)
 
 ## O que este laboratório pratica
 
